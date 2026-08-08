@@ -116,33 +116,34 @@ Visualization Layer
 
 ## 📸 Results
 
-### Student Monitoring
+### 🏗️ System Architecture
 
-Front and back camera feeds are used to monitor students
-and assign tracking IDs.
+The architecture illustrates the complete examination monitoring
+pipeline, including front and back camera inputs, YOLOv8-based
+object detection, ByteTrack tracking, gaze estimation, behavior
+analysis, suspicion scoring, and the visualization/dashboard layer.
 
-<img width="549" height="284" alt="Student Monitoring" src="https://github.com/user-attachments/assets/ee315aed-7006-4738-9767-bc8fcbb295a1">
-
----
-
-### Multi-Camera Monitoring
-
-The system uses front and back camera feeds to provide
-additional monitoring and validation of the examination
-environment.
-
-<img width="573" height="290" alt="Multi-Camera Monitoring" src="https://github.com/user-attachments/assets/54afdf13-a064-4cdd-bbc7-315f8b7ebd45">
+<img width="549" height="284" alt="System Architecture" src="https://github.com/user-attachments/assets/ee315aed-7006-4738-9767-bc8fcbb295a1">
 
 ---
 
-### Suspicious Activity Detection
+### 🚨 Suspicious Detection
 
-The system identifies and highlights potentially suspicious
-activities in the examination environment.
+The system monitors students from the front and back camera feeds
+and detects potentially suspicious activities using the
+tracking and behavioral analysis pipeline.
 
-<img width="533" height="284" alt="Suspicious Activity Detection" src="https://github.com/user-attachments/assets/49f020d8-f7cc-4666-b6ba-2a45b566f7b9">
+<img width="573" height="290" alt="Suspicious Detection" src="https://github.com/user-attachments/assets/54afdf13-a064-4cdd-bbc7-315f8b7ebd45">
 
 ---
+
+### 🆔 Student ID Assignment and Monitoring
+
+Students are assigned unique IDs and monitored using the front
+camera, while the back camera is used for additional validation
+of the monitored examination environment.
+
+<img width="533" height="284" alt="Student ID Assignment and Monitoring" src="https://github.com/user-attachments/assets/49f020d8-f7cc-4666-b6ba-2a45b566f7b9">
 
 ## 🚀 Getting Started
 
